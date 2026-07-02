@@ -1,0 +1,11 @@
+PRIMARY = "#2563EB"
+SECONDARY = "#1E293B"
+BACKGROUND = "#F8FAFC"
+CARD = "#FFFFFF"
+TEXT = "#1F2937"
+SUCCESS = "#22C55E"
+ERROR = "#EF4444"
+
+FONT = ("Segoe UI", 11)
+TITLE_FONT = ("Segoe UI", 22, "bold")
+BUTTON_FONT = ("Segoe UI", 11, "bold")
